@@ -2,7 +2,7 @@
 
 **HR Shared Services Associate · Registered Psychometrician · MA Psychology graduate candidate**
 
-Results-driven HR Shared Services Associate and Registered Psychometrician with 4+ years of global HR experience in end-to-end recruitment operations, interview scheduling, onboarding, and analytics. Former psychology instructor with strong communication and leadership skills. Skilled in leveraging HR technology and data tools to drive operational efficiency and compliance.
+Results-driven HR Shared Services Associate and Registered Psychometrician with 4+ years of global HR experience in end-to-end recruitment operations, interview scheduling, onboarding, and analytics. Skilled in leveraging HR technology and data tools, and in building AI agents and automations with Microsoft Copilot and Power Platform to drive efficiency, compliance, and AI adoption.
 
 [LinkedIn](https://www.linkedin.com/in/dom-joseph-rivera/) · [The Change Dispatch](https://dom-rivera.github.io/change-dispatch)
 
